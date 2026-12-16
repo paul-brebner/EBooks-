@@ -1,0 +1,1 @@
+Here's a bunch of PDF "books" based on my blogs and talks over the last decade. The idea is to combine multiple blogs under related topics and themes as the blogs were sometimes published over time and in blog series.
